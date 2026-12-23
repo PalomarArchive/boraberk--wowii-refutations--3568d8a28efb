@@ -9,8 +9,8 @@ The repository has two parts, each with its own Challenge, Solution and Comparat
 
 | part | conjectures | Challenge | configuration | metadata |
 |---|---:|---|---|---|
-| forest number and tree number | 24 | `ForestTreeChallenge.lean` | `comparator-forest-tree.json` | `formalization-forest-tree.yaml` |
-| total domination number | 19 | `TotalDominationChallenge.lean` | `comparator-total-domination.json` | `formalization-total-domination.yaml` |
+| forest number and tree number | 24 | `ForestTreeChallenge.lean` | `comparator-forest-tree.json` | `metadata/forest-tree/formalization.yaml` |
+| total domination number | 19 | `TotalDominationChallenge.lean` | `comparator-total-domination.json` | `metadata/total-domination/formalization.yaml` |
 
 The statements and the definitions are those of [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures)
 (`FormalConjectures/WrittenOnTheWallII` and `FormalConjecturesForMathlib/Combinatorics/SimpleGraph`). The docstring of each

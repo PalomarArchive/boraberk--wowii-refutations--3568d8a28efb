@@ -93,6 +93,8 @@ Each graph is given by an edge list. The proofs use short certificates that the 
 - Distances: a table that changes by at most one along every edge and strictly decreases toward the source.
 
 `WowiiRefutations/FC` contains the modules of `FormalConjecturesForMathlib` that the proofs use, with their import paths changed.
+One supporting lemma, `havelHakimiStep_length_cons` (used only for the termination of `residueAux`), has a different proof, because
+Comparator needs the same proof term in Challenge and Solution.
 All proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Scope

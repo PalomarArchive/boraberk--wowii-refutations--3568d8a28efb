@@ -1,0 +1,166 @@
+version: v0.4
+project:
+  name: 'Written on the Wall II: refutations of 24 lower bounds on the forest number and the tree number'
+  description: >-
+    Proofs that 24 conjectured lower bounds from E. DeLaVina's Written on the Wall II (Conjectures of
+    Graffiti.pc) are false. Twelve of them bound the order of a largest induced forest of a connected graph
+    and twelve the order of a largest induced tree, in terms of invariants such as the independence number,
+    the residue, the order of a largest induced path or bipartite subgraph, average distances, eccentricities
+    and local independence numbers. Each proof gives an explicit finite connected graph, with at most 27
+    vertices, that violates the bound.
+  authors:
+  - Bora Berk Akdeniz
+  license: Apache-2.0
+  responsible_maintainers:
+  - Bora Berk Akdeniz
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - '05C05'
+  - '05C12'
+  - '05C69'
+sources:
+- title: 'Written on the Wall II, Conjectures of Graffiti.pc'
+  authors:
+  - Ermelinda DeLaVina
+  relationship: independently-proves
+  id: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html
+  location: 'Conjectures 38, 39, 42, 43, 44, 46, 49, 51, 52, 53, 55, 56, 69, 70, 71, 73, 74, 75, 77, 78, 79, 81, 82, 83'
+  note: >-
+    The register states the conjectures and lists each as closed by a counterexample. The graphs of 39 and 71
+    are the register's own counterexamples. The other graphs were found independently of the register.
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures
+  relationship: builds-on
+  note: >-
+    The definitions and the statements are copied from Formal Conjectures (statements: pull requests 10162),
+    where they are stated without proof. WowiiRefutations/FC contains its supporting modules.
+status:
+  scope: >-
+    Refutations of conjectures 38, 39, 42, 43, 44, 46, 49, 51, 52, 53, 55, 56, 69, 70, 71, 73, 74, 75, 77, 78,
+    79, 81, 82, 83 as stated in Formal Conjectures. No claim that a counterexample is smallest and no claim of
+    novelty. For 55 the Lean proof uses a 7-vertex graph instead of the graph in the docstring.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude (Anthropic)
+    - Codex (OpenAI)
+    framework: Claude Code and Codex
+    tool_setup: >-
+      Claude ran the searches for the counterexamples and wrote the Lean proofs; Codex found the graphs of 46
+      and 75. The work was directed by the author. Searches used Python, C, nauty and the Wolfram Language.
+fidelity:
+  divergences: []
+review:
+  status: agent-reviewed
+  notes: >-
+    The Lean statements were reviewed in Formal Conjectures pull requests 10159, 10160 and 10162 (reviewers
+    bocowgill and codrut3, and automated review). The Lean proofs have been checked by Lean, not by an
+    independent human reader.
+alignment:
+  namespace: WrittenOnTheWallII
+  statements:
+  - source: 'Written on the Wall II, Conjecture 38 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture38.conjecture38
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 39 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture39.conjecture39
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 42 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture42.conjecture42
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 43 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture43.conjecture43
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 44 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture44.conjecture44
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 46 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture46.conjecture46
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 49 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture49.conjecture49
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 51 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture51.conjecture51
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 52 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture52.conjecture52
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 53 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture53.conjecture53
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 55 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture55.conjecture55
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 56 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture56.conjecture56
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 69 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture69.conjecture69
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 70 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture70.conjecture70
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 71 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture71.conjecture71
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 73 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture73.conjecture73
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 74 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture74.conjecture74
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 75 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture75.conjecture75
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 77 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture77.conjecture77
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 78 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture78.conjecture78
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 79 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture79.conjecture79
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 81 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture81.conjecture81
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 82 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture82.conjecture82
+    module: ForestTreeSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 83 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture83.conjecture83
+    module: ForestTreeSolution
+    status: proved

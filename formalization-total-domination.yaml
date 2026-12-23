@@ -1,0 +1,146 @@
+version: v0.4
+project:
+  name: 'Written on the Wall II: refutations of 19 bounds on the total domination number'
+  description: >-
+    Proofs that 19 conjectured bounds on the total domination number from E. DeLaVina's Written on the Wall II
+    (Conjectures of Graffiti.pc) are false. Eleven are upper bounds for connected graphs with more than two
+    vertices, in terms of invariants such as the matching number, the residue, the path covering number, the
+    radius, the diameter and the independence number. Eight are bounds for trees with more than two vertices,
+    two upper and six lower. Each proof gives an explicit finite graph, with at most 42 vertices, that
+    violates the bound.
+  authors:
+  - Bora Berk Akdeniz
+  license: Apache-2.0
+  responsible_maintainers:
+  - Bora Berk Akdeniz
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - '05C69'
+  - '05C05'
+  - '05C12'
+  - '05C70'
+sources:
+- title: 'Written on the Wall II, Conjectures of Graffiti.pc'
+  authors:
+  - Ermelinda DeLaVina
+  relationship: independently-proves
+  id: https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html
+  location: 'Conjectures 283, 284, 286, 289, 292, 293, 300, 303, 311, 312, 313, 336, 339, 358, 359, 368, 374, 375, 378'
+  note: >-
+    The register states the conjectures and lists each as closed by a counterexample. The tree of 368 has the
+    shape of the register's own counterexample. The other graphs were found independently of the register.
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures
+  relationship: builds-on
+  note: >-
+    The definitions and the statements are copied from Formal Conjectures (statements: pull requests 10159 and
+    10160), where they are stated without proof. WowiiRefutations/FC contains its supporting modules.
+status:
+  scope: >-
+    Refutations of conjectures 283, 284, 286, 289, 292, 293, 300, 303, 311, 312, 313, 336, 339, 358, 359, 368,
+    374, 375, 378 as stated in Formal Conjectures. No claim that a counterexample is smallest and no claim of
+    novelty. For 374 the Lean proof uses the path on 4 vertices instead of the graph in the docstring.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude (Anthropic)
+    framework: Claude Code
+    tool_setup: >-
+      Claude ran the searches for the counterexamples and wrote the Lean proofs. The work was directed by the
+      author. Searches used Python, C, nauty and the Wolfram Language.
+fidelity:
+  divergences: []
+review:
+  status: agent-reviewed
+  notes: >-
+    The Lean statements were reviewed in Formal Conjectures pull requests 10159, 10160 and 10162 (reviewers
+    bocowgill and codrut3, and automated review). The Lean proofs have been checked by Lean, not by an
+    independent human reader.
+alignment:
+  namespace: WrittenOnTheWallII
+  statements:
+  - source: 'Written on the Wall II, Conjecture 283 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture283.conjecture283
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 284 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture284.conjecture284
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 286 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture286.conjecture286
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 289 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture289.conjecture289
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 292 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture292.conjecture292
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 293 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture293.conjecture293
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 300 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture300.conjecture300
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 303 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture303.conjecture303
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 311 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture311.conjecture311
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 312 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture312.conjecture312
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 313 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture313.conjecture313
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 336 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture336.conjecture336
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 339 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture339.conjecture339
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 358 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture358.conjecture358
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 359 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture359.conjecture359
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 368 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture368.conjecture368
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 374 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture374.conjecture374
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 375 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture375.conjecture375
+    module: TotalDominationSolution
+    status: proved
+  - source: 'Written on the Wall II, Conjecture 378 (refuted)'
+    lean: WrittenOnTheWallII.GraphConjecture378.conjecture378
+    module: TotalDominationSolution
+    status: proved

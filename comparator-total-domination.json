@@ -1,0 +1,30 @@
+{
+  "challenge_module": "TotalDominationChallenge",
+  "solution_module": "TotalDominationSolution",
+  "theorem_names": [
+    "WrittenOnTheWallII.GraphConjecture283.conjecture283",
+    "WrittenOnTheWallII.GraphConjecture284.conjecture284",
+    "WrittenOnTheWallII.GraphConjecture286.conjecture286",
+    "WrittenOnTheWallII.GraphConjecture289.conjecture289",
+    "WrittenOnTheWallII.GraphConjecture292.conjecture292",
+    "WrittenOnTheWallII.GraphConjecture293.conjecture293",
+    "WrittenOnTheWallII.GraphConjecture300.conjecture300",
+    "WrittenOnTheWallII.GraphConjecture303.conjecture303",
+    "WrittenOnTheWallII.GraphConjecture311.conjecture311",
+    "WrittenOnTheWallII.GraphConjecture312.conjecture312",
+    "WrittenOnTheWallII.GraphConjecture313.conjecture313",
+    "WrittenOnTheWallII.GraphConjecture336.conjecture336",
+    "WrittenOnTheWallII.GraphConjecture339.conjecture339",
+    "WrittenOnTheWallII.GraphConjecture358.conjecture358",
+    "WrittenOnTheWallII.GraphConjecture359.conjecture359",
+    "WrittenOnTheWallII.GraphConjecture368.conjecture368",
+    "WrittenOnTheWallII.GraphConjecture374.conjecture374",
+    "WrittenOnTheWallII.GraphConjecture375.conjecture375",
+    "WrittenOnTheWallII.GraphConjecture378.conjecture378"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

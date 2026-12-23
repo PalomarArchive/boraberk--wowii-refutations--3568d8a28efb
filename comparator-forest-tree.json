@@ -1,0 +1,35 @@
+{
+  "challenge_module": "ForestTreeChallenge",
+  "solution_module": "ForestTreeSolution",
+  "theorem_names": [
+    "WrittenOnTheWallII.GraphConjecture38.conjecture38",
+    "WrittenOnTheWallII.GraphConjecture39.conjecture39",
+    "WrittenOnTheWallII.GraphConjecture42.conjecture42",
+    "WrittenOnTheWallII.GraphConjecture43.conjecture43",
+    "WrittenOnTheWallII.GraphConjecture44.conjecture44",
+    "WrittenOnTheWallII.GraphConjecture46.conjecture46",
+    "WrittenOnTheWallII.GraphConjecture49.conjecture49",
+    "WrittenOnTheWallII.GraphConjecture51.conjecture51",
+    "WrittenOnTheWallII.GraphConjecture52.conjecture52",
+    "WrittenOnTheWallII.GraphConjecture53.conjecture53",
+    "WrittenOnTheWallII.GraphConjecture55.conjecture55",
+    "WrittenOnTheWallII.GraphConjecture56.conjecture56",
+    "WrittenOnTheWallII.GraphConjecture69.conjecture69",
+    "WrittenOnTheWallII.GraphConjecture70.conjecture70",
+    "WrittenOnTheWallII.GraphConjecture71.conjecture71",
+    "WrittenOnTheWallII.GraphConjecture73.conjecture73",
+    "WrittenOnTheWallII.GraphConjecture74.conjecture74",
+    "WrittenOnTheWallII.GraphConjecture75.conjecture75",
+    "WrittenOnTheWallII.GraphConjecture77.conjecture77",
+    "WrittenOnTheWallII.GraphConjecture78.conjecture78",
+    "WrittenOnTheWallII.GraphConjecture79.conjecture79",
+    "WrittenOnTheWallII.GraphConjecture81.conjecture81",
+    "WrittenOnTheWallII.GraphConjecture82.conjecture82",
+    "WrittenOnTheWallII.GraphConjecture83.conjecture83"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

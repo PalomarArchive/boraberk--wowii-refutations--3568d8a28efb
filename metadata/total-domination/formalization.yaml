@@ -41,7 +41,9 @@ status:
   scope: >-
     Refutations of conjectures 283, 284, 286, 289, 292, 293, 300, 303, 311, 312, 313, 336, 339, 358, 359, 368,
     374, 375, 378 as stated in Formal Conjectures. No claim that a counterexample is smallest and no claim of
-    novelty. For 374 the Lean proof uses the path on 4 vertices instead of the graph in the docstring.
+    novelty. For 374 the Lean proof uses the path on 4 vertices instead of the graph in the docstring. The
+    docstring of 378 adds a remark that is not in Formal Conjectures: if no vertex has degree 2, the undefined
+    average distance is taken to be 0.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
